@@ -1,7 +1,7 @@
 # Paper Reviews
 
 This repository contains my independent reviews of research papers  
-in the field of [전공/관심분야].
+in the field of Chemistry.
 
 ## Purpose
 - To understand current research trends
@@ -9,7 +9,4 @@ in the field of [전공/관심분야].
 - To develop my own research interests
 
 ## Topics
-- [예: Computational Neuroscience]
-- [예: Machine Learning for Physics]
-
-Each review includes a summary and my critical thoughts.
+- Allosteric Activation of VCP by Small Molecule Mimicry
